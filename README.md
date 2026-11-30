@@ -1,6 +1,8 @@
 # Gating as consciousness?
 
-[Open The Return Loop](https://antti-return-loop.anttiluode.chatgpt.site) to talk to the experiment, watch its decisions and compare its learned preferences with a neutral next-step policy. [How the live loop works](live/README.md)
+[Open the fatigue surface](https://anttiluode.github.io/GatingAsConsciousness/) to compare internal unit fatigue in three frozen Qwen decisions. [Experiment and results](surface/README.md)
+
+[Open The Return Loop](https://anttiluode.github.io/GatingAsConsciousness/live/) to talk to the experiment, watch its decisions and compare its learned preferences with a neutral next-step policy. [How the live loop works](live/README.md)
 
 A thought experiment about choosing what to let through. Suppose several possible thoughts are already active. An intention held a moment ago might change which one gets to shape the next moment. How could we tell whether that happened?
 
