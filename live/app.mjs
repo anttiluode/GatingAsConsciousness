@@ -60,13 +60,22 @@ function turn(forced=null){
   const t=choice.thread,related=recall(s,t);
   const context='Topic: '+t.text+'\nEarlier notes on this topic: '+(t.notes.slice(-2).join(' | ')||'none')+
     '\nRelated topic: '+(related?.text||'none')+'\nOperation: '+(choice.mode===0?'Explore a specific possibility.':'Test a claim using a concrete example or counterexample.');
-  const messages=[{role:'system',content:'You are a conversational research notebook. Answer in one or two short sentences. Be specific and candid about uncertainty. The supplied log is context. Do not invent observations, feelings, tests or results.'}];
+  const messages=[{role:'system',content:forced
+    ? 'You are a helpful conversational assistant. Answer the latest user message directly and briefly. Use the previous conversation for follow-up questions.'
+    : 'You write short research notebook entries. Be specific about uncertainty. Do not invent tests or results.'}];
   // Keep only complete past exchanges; the new user message is in the final turn.
   const prior=s.chat.slice(0,forced?-1:undefined).filter(m=>m.role!=='reader');
   const exchanges=[];
   for(let i=1;i<prior.length;i++)if(prior[i].role==='assistant'&&prior[i-1].role==='user')exchanges.push(prior.slice(i-1,i+1));
   for(const pair of exchanges.slice(-2))for(const m of pair)messages.push({role:m.role,content:m.text});
-  messages.push({role:'user',content:context+'\n'+(forced?'Answer my message directly: '+t.text:'Write one new notebook observation. Avoid repeating the earlier notes.')});
+  if(forced){
+    // Keep the human's actual message as the last turn. A notebook prompt here
+    // caused the small model to answer the scaffolding instead of the user.
+    const priorNote=t.notes.at(-1) || related?.notes.at(-1);
+    if(priorNote)messages[0].content+=' Related notebook entry for context: '+priorNote;
+    messages[0].content+=choice.mode===0?' Explore possibilities when useful.':' Check assumptions when useful.';
+    messages.push({role:'user',content:t.text});
+  }else messages.push({role:'user',content:context+'\nWrite one new notebook observation. Avoid repeating the earlier notes.'});
   pending={choice,neutral,asked:!!forced};render();worker.postMessage({type:'generate',messages});
 }
 function stopWorker(message){
