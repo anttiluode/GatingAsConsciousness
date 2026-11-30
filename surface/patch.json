@@ -1,0 +1,23 @@
+{
+  "url": "https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/22942cb7d7ba4cc81bb4673549ca4d4614469b5e/onnx/model_q4.onnx",
+  "size": 786156820,
+  "sha256": "09235a3b1c135cd04ef570e5053b5c079e028078a2cc5f76ba6a251e91bf3296",
+  "activation": "/model/layers.12/mlp/Mul_output_0",
+  "edits": [
+    {
+      "start": 18,
+      "end": 24,
+      "insert": "Opyb7/YC"
+    },
+    {
+      "start": 296136,
+      "end": 296394,
+      "insert": "Ck8KIS9tb2RlbC9sYXllcnMuMTIvbWxwL011bF9vdXRwdXRfMAoJdW5pdF9nYXRlEg1zdXJmYWNlX2dhdGVkGgtVbml0RmF0aWd1ZSIDTXVsCusBCg1zdXJmYWNlX2dhdGVkChRvbm54OjpNYXRNdWxfODUxM19RNAoYb25ueDo6TWF0TXVsXzg1MTNfc2NhbGVzEi4vbW9kZWwvbGF5ZXJzLjEyL21scC9kb3duX3Byb2ovTWF0TXVsX291dHB1dF8wGigvbW9kZWwvbGF5ZXJzLjEyL21scC9kb3duX3Byb2ovTWF0TXVsX1E0IgtNYXRNdWxOQml0cyoJCgFLGIAmoAECKgkKAU4YgAegAQIqCwoEYml0cxgEoAECKhEKCmJsb2NrX3NpemUYIKABAjoNY29tLm1pY3Jvc29mdA=="
+    },
+    {
+      "start": 786156797,
+      "end": 786156797,
+      "insert": "Wi8KCXVuaXRfZ2F0ZRIiCiAIARIcCgIIAQoREg9zZXF1ZW5jZV9sZW5ndGgKAwiAJmJHCiEvbW9kZWwvbGF5ZXJzLjEyL21scC9NdWxfb3V0cHV0XzASIgogCAESHAoCCAEKERIPc2VxdWVuY2VfbGVuZ3RoCgMIgCY="
+    }
+  ]
+}
