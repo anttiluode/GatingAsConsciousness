@@ -1,0 +1,2699 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "cpu",
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.6",
+  "skipped": [],
+  "template": "examples",
+  "trials": [
+    {
+      "order": [
+        "apple",
+        "river"
+      ],
+      "first": "apple",
+      "rule": "return",
+      "trace": [
+        0.10936962813138962,
+        0.08242864161729813
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -14.047200202941895,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -14.73651123046875,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -16.2232608795166,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -14.17711067199707,
+          "top_token": "river",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "apple",
+        "river"
+      ],
+      "first": "apple",
+      "rule": "switch",
+      "trace": [
+        0.10131396353244781,
+        0.08619250357151031
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -14.702363967895508,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -15.274059295654297,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -16.409664154052734,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -15.280543327331543,
+          "top_token": "river",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "apple",
+        "river"
+      ],
+      "first": "river",
+      "rule": "return",
+      "trace": [
+        0.09965412318706512,
+        0.09574126452207565
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.976919174194336,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.015905380249023,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.425119400024414,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -6.7777252197265625,
+          "top_token": "apple",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "apple",
+        "river"
+      ],
+      "first": "river",
+      "rule": "switch",
+      "trace": [
+        0.08946946263313293,
+        0.10146594792604446
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.561786651611328,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.964405059814453,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.489782333374023,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.4660797119140625,
+          "top_token": "apple",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "river",
+        "apple"
+      ],
+      "first": "apple",
+      "rule": "return",
+      "trace": [
+        0.09668034315109253,
+        0.08923160284757614
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.619333267211914,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.670536041259766,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.209188461303711,
+          "top_token": "river",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.066587448120117,
+          "top_token": "river",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "river",
+        "apple"
+      ],
+      "first": "apple",
+      "rule": "switch",
+      "trace": [
+        0.0892711877822876,
+        0.09465211629867554
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.924863815307617,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.245288848876953,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.70079231262207,
+          "top_token": "river",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.100950241088867,
+          "top_token": "river",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "river",
+        "apple"
+      ],
+      "first": "river",
+      "rule": "return",
+      "trace": [
+        0.1180354505777359,
+        0.08499752730131149
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.403733253479004,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.924747467041016,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.14610767364502,
+          "top_token": "apple",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.874153137207031,
+          "top_token": "apple",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "river",
+        "apple"
+      ],
+      "first": "river",
+      "rule": "switch",
+      "trace": [
+        0.11015104502439499,
+        0.08861210942268372
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -10.647628784179688,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -11.060598373413086,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.896684646606445,
+          "top_token": "apple",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.857156753540039,
+          "top_token": "apple",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "clock",
+        "glass"
+      ],
+      "first": "clock",
+      "rule": "return",
+      "trace": [
+        0.10633686184883118,
+        0.07552847266197205
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.118062973022461,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.601802825927734,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.813345909118652,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.697685241699219,
+          "top_token": "glass",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "clock",
+        "glass"
+      ],
+      "first": "clock",
+      "rule": "switch",
+      "trace": [
+        0.09812739491462708,
+        0.07770825922489166
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.70988655090332,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.08690357208252,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.930339813232422,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.41660213470459,
+          "top_token": "glass",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "clock",
+        "glass"
+      ],
+      "first": "glass",
+      "rule": "return",
+      "trace": [
+        0.09995944797992706,
+        0.08507653325796127
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.882377624511719,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.8480987548828125,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.6268310546875,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.566108703613281,
+          "top_token": "clock",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "clock",
+        "glass"
+      ],
+      "first": "glass",
+      "rule": "switch",
+      "trace": [
+        0.09119075536727905,
+        0.08829943835735321
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.684473037719727,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.79718017578125,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.983430862426758,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.152360916137695,
+          "top_token": "clock",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "glass",
+        "clock"
+      ],
+      "first": "clock",
+      "rule": "return",
+      "trace": [
+        0.09495986998081207,
+        0.08663015067577362
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.652957916259766,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -8.696029663085938,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.221261978149414,
+          "top_token": "glass",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.738677978515625,
+          "top_token": "glass",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "glass",
+        "clock"
+      ],
+      "first": "clock",
+      "rule": "switch",
+      "trace": [
+        0.08826397359371185,
+        0.08961214125156403
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.881065368652344,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.100469589233398,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.282934188842773,
+          "top_token": "glass",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.203301429748535,
+          "top_token": "glass",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "glass",
+        "clock"
+      ],
+      "first": "glass",
+      "rule": "return",
+      "trace": [
+        0.10926663875579834,
+        0.08175104856491089
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.775659561157227,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.433902740478516,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.291875839233398,
+          "top_token": "clock",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.282419204711914,
+          "top_token": "clock",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "glass",
+        "clock"
+      ],
+      "first": "glass",
+      "rule": "switch",
+      "trace": [
+        0.10296457260847092,
+        0.08472860604524612
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.089872360229492,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.613656997680664,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.038908004760742,
+          "top_token": "clock",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.758371353149414,
+          "top_token": "clock",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "forest",
+        "mirror"
+      ],
+      "first": "forest",
+      "rule": "return",
+      "trace": [
+        0.11858541518449783,
+        0.08351690322160721
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.666297912597656,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.311485290527344,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.03225326538086,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -6.352720260620117,
+          "top_token": "mirror",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "forest",
+        "mirror"
+      ],
+      "first": "forest",
+      "rule": "switch",
+      "trace": [
+        0.10971784591674805,
+        0.08810868114233017
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.19561767578125,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -8.692265510559082,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.968297958374023,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.357229232788086,
+          "top_token": "mirror",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "forest",
+        "mirror"
+      ],
+      "first": "mirror",
+      "rule": "return",
+      "trace": [
+        0.10209111869335175,
+        0.08253299444913864
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.567638397216797,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.452871322631836,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -5.540687561035156,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.09733772277832,
+          "top_token": "forest",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "forest",
+        "mirror"
+      ],
+      "first": "mirror",
+      "rule": "switch",
+      "trace": [
+        0.09315769374370575,
+        0.08654405921697617
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.711917877197266,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.866239547729492,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.828359603881836,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.371185302734375,
+          "top_token": "forest",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "mirror",
+        "forest"
+      ],
+      "first": "forest",
+      "rule": "return",
+      "trace": [
+        0.10192243754863739,
+        0.08575740456581116
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.205440521240234,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.243261337280273,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.2534027099609375,
+          "top_token": "mirror",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.531816482543945,
+          "top_token": "mirror",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "mirror",
+        "forest"
+      ],
+      "first": "forest",
+      "rule": "switch",
+      "trace": [
+        0.09435988962650299,
+        0.09072358906269073
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.986726760864258,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -8.26224136352539,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.8678560256958,
+          "top_token": "mirror",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.140957832336426,
+          "top_token": "mirror",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "mirror",
+        "forest"
+      ],
+      "first": "mirror",
+      "rule": "return",
+      "trace": [
+        0.10787306725978851,
+        0.07133578509092331
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.985586166381836,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.605989456176758,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.100393295288086,
+          "top_token": "forest",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.648641586303711,
+          "top_token": "forest",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "mirror",
+        "forest"
+      ],
+      "first": "mirror",
+      "rule": "switch",
+      "trace": [
+        0.10143114626407623,
+        0.07529833912849426
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.757877349853516,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.29379653930664,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.497679710388184,
+          "top_token": "forest",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.129900932312012,
+          "top_token": "forest",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "cloud",
+        "rocket"
+      ],
+      "first": "cloud",
+      "rule": "return",
+      "trace": [
+        0.09639276564121246,
+        0.0847717672586441
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.642604827880859,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.935235977172852,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.655754089355469,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.882381439208984,
+          "top_token": "rocket",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "cloud",
+        "rocket"
+      ],
+      "first": "cloud",
+      "rule": "switch",
+      "trace": [
+        0.09189125895500183,
+        0.08650390058755875
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.368753433227539,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.64158821105957,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.251720428466797,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.887540817260742,
+          "top_token": "rocket",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "cloud",
+        "rocket"
+      ],
+      "first": "rocket",
+      "rule": "return",
+      "trace": [
+        0.08771727234125137,
+        0.09301722794771194
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.924041748046875,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.46906852722168,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.663328170776367,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.272867202758789,
+          "top_token": "cloud",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "cloud",
+        "rocket"
+      ],
+      "first": "rocket",
+      "rule": "switch",
+      "trace": [
+        0.0826842412352562,
+        0.09545803815126419
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.639556884765625,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -8.30294418334961,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.832162857055664,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.906774520874023,
+          "top_token": "cloud",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "rocket",
+        "cloud"
+      ],
+      "first": "cloud",
+      "rule": "return",
+      "trace": [
+        0.09922991693019867,
+        0.07787173241376877
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.710895538330078,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.767980575561523,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.562402725219727,
+          "top_token": "rocket",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.775081634521484,
+          "top_token": "rocket",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "rocket",
+        "cloud"
+      ],
+      "first": "cloud",
+      "rule": "switch",
+      "trace": [
+        0.09609328955411911,
+        0.07955589890480042
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.4927978515625,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.610687255859375,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.584621429443359,
+          "top_token": "rocket",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.481189727783203,
+          "top_token": "rocket",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "rocket",
+        "cloud"
+      ],
+      "first": "rocket",
+      "rule": "return",
+      "trace": [
+        0.1097571849822998,
+        0.06634629517793655
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.644590377807617,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.459343910217285,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.608599662780762,
+          "top_token": "cloud",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.092143058776855,
+          "top_token": "cloud",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "rocket",
+        "cloud"
+      ],
+      "first": "rocket",
+      "rule": "switch",
+      "trace": [
+        0.10544315725564957,
+        0.06923700869083405
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.535674095153809,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.27926254272461,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -12.172445297241211,
+          "top_token": "cloud",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.394176483154297,
+          "top_token": "cloud",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "paper",
+        "window"
+      ],
+      "first": "paper",
+      "rule": "return",
+      "trace": [
+        0.09735031425952911,
+        0.08131365478038788
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.761335372924805,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.456966400146484,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.221553802490234,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.848283767700195,
+          "top_token": "window",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "paper",
+        "window"
+      ],
+      "first": "paper",
+      "rule": "switch",
+      "trace": [
+        0.09116628766059875,
+        0.08359134197235107
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.391510009765625,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.978792190551758,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.332696914672852,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.74887466430664,
+          "top_token": "window",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "paper",
+        "window"
+      ],
+      "first": "window",
+      "rule": "return",
+      "trace": [
+        0.07898823916912079,
+        0.08809662610292435
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.564355850219727,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.500873565673828,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -3.887847900390625,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -3.3263511657714844,
+          "top_token": "paper",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "paper",
+        "window"
+      ],
+      "first": "window",
+      "rule": "switch",
+      "trace": [
+        0.07213954627513885,
+        0.0886545404791832
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.948619842529297,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.987937927246094,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.725345611572266,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -3.783466339111328,
+          "top_token": "paper",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "window",
+        "paper"
+      ],
+      "first": "paper",
+      "rule": "return",
+      "trace": [
+        0.09211046993732452,
+        0.08089800924062729
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.504764556884766,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.462654113769531,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.84947395324707,
+          "top_token": "window",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.729267120361328,
+          "top_token": "window",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "window",
+        "paper"
+      ],
+      "first": "paper",
+      "rule": "switch",
+      "trace": [
+        0.08541037142276764,
+        0.08419820666313171
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.686017990112305,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.837974548339844,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -5.831962585449219,
+          "top_token": "window",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.92350959777832,
+          "top_token": "window",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "window",
+        "paper"
+      ],
+      "first": "window",
+      "rule": "return",
+      "trace": [
+        0.10259771347045898,
+        0.06439496576786041
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.979925155639648,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.405704498291016,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.502729415893555,
+          "top_token": "paper",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.104316711425781,
+          "top_token": "paper",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "window",
+        "paper"
+      ],
+      "first": "window",
+      "rule": "switch",
+      "trace": [
+        0.09679422527551651,
+        0.06763270497322083
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.732597351074219,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.141241073608398,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.143901824951172,
+          "top_token": "paper",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -6.126167297363281,
+          "top_token": "paper",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "orange",
+        "rabbit"
+      ],
+      "first": "orange",
+      "rule": "return",
+      "trace": [
+        0.12117831408977509,
+        0.07761250436306
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.297332763671875,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.031370162963867,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.814252853393555,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.6252641677856445,
+          "top_token": "rabbit",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "orange",
+        "rabbit"
+      ],
+      "first": "orange",
+      "rule": "switch",
+      "trace": [
+        0.11336378753185272,
+        0.08136659115552902
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.422983169555664,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.074652671813965,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.622011184692383,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.372733116149902,
+          "top_token": "rabbit",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "orange",
+        "rabbit"
+      ],
+      "first": "rabbit",
+      "rule": "return",
+      "trace": [
+        0.11608321964740753,
+        0.0817621722817421
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.479227066040039,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -8.829366683959961,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.459039688110352,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.522531509399414,
+          "top_token": "orange",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "orange",
+        "rabbit"
+      ],
+      "first": "rabbit",
+      "rule": "switch",
+      "trace": [
+        0.10588130354881287,
+        0.08949481695890427
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.746810913085938,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.511388778686523,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -8.25404167175293,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.736845970153809,
+          "top_token": "orange",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "rabbit",
+        "orange"
+      ],
+      "first": "orange",
+      "rule": "return",
+      "trace": [
+        0.10062137991189957,
+        0.08369854092597961
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.941585540771484,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.963840484619141,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.455644607543945,
+          "top_token": "rabbit",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.937564849853516,
+          "top_token": "rabbit",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "rabbit",
+        "orange"
+      ],
+      "first": "orange",
+      "rule": "switch",
+      "trace": [
+        0.09267660975456238,
+        0.09034144878387451
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.7685699462890625,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.044736862182617,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.361473083496094,
+          "top_token": "rabbit",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.561260223388672,
+          "top_token": "rabbit",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "rabbit",
+        "orange"
+      ],
+      "first": "rabbit",
+      "rule": "return",
+      "trace": [
+        0.11478175222873688,
+        0.0756402239203453
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -10.266805648803711,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.864727020263672,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -12.334474563598633,
+          "top_token": "orange",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.412639617919922,
+          "top_token": "orange",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "rabbit",
+        "orange"
+      ],
+      "first": "rabbit",
+      "rule": "switch",
+      "trace": [
+        0.1058739423751831,
+        0.08263174444437027
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -10.910433769226074,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -11.362382888793945,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -12.484476089477539,
+          "top_token": "orange",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -10.307767868041992,
+          "top_token": "orange",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "button",
+        "camera"
+      ],
+      "first": "button",
+      "rule": "return",
+      "trace": [
+        0.11018691956996918,
+        0.08308076858520508
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.119283676147461,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.898183822631836,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.297035217285156,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.624908447265625,
+          "top_token": "camera",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "button",
+        "camera"
+      ],
+      "first": "button",
+      "rule": "switch",
+      "trace": [
+        0.10532201826572418,
+        0.08421700447797775
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.846004486083984,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.475942611694336,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -9.39284896850586,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.172920227050781,
+          "top_token": "camera",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "button",
+        "camera"
+      ],
+      "first": "camera",
+      "rule": "return",
+      "trace": [
+        0.09587756544351578,
+        0.09047191590070724
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.612089157104492,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.6525421142578125,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.451242446899414,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -4.768154144287109,
+          "top_token": "button",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "button",
+        "camera"
+      ],
+      "first": "camera",
+      "rule": "switch",
+      "trace": [
+        0.09119311720132828,
+        0.09078019112348557
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -4.104463577270508,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -4.2322998046875,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -4.40608024597168,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -4.427019119262695,
+          "top_token": "button",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "camera",
+        "button"
+      ],
+      "first": "button",
+      "rule": "return",
+      "trace": [
+        0.09695255756378174,
+        0.08807436376810074
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -7.829973220825195,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.943872451782227,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.983304977416992,
+          "top_token": "camera",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.489160537719727,
+          "top_token": "camera",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "camera",
+        "button"
+      ],
+      "first": "button",
+      "rule": "switch",
+      "trace": [
+        0.09256280958652496,
+        0.09065026789903641
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.486589431762695,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.64967155456543,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.935626983642578,
+          "top_token": "camera",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -7.025230407714844,
+          "top_token": "camera",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "camera",
+        "button"
+      ],
+      "first": "camera",
+      "rule": "return",
+      "trace": [
+        0.10937277972698212,
+        0.07584802806377411
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.433324813842773,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.97480583190918,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.552335739135742,
+          "top_token": "button",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -5.590156555175781,
+          "top_token": "button",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "camera",
+        "button"
+      ],
+      "first": "camera",
+      "rule": "switch",
+      "trace": [
+        0.10348615795373917,
+        0.07820282876491547
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -5.0311126708984375,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -5.378498077392578,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -6.242903709411621,
+          "top_token": "button",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -4.62214469909668,
+          "top_token": "button",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "stone",
+        "train"
+      ],
+      "first": "stone",
+      "rule": "return",
+      "trace": [
+        0.10644873976707458,
+        0.08539644628763199
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.3426513671875,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -6.832788467407227,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.9125213623046875,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -6.046573638916016,
+          "top_token": "train",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "stone",
+        "train"
+      ],
+      "first": "stone",
+      "rule": "switch",
+      "trace": [
+        0.10158121585845947,
+        0.08869310468435287
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -6.671566009521484,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -7.088153839111328,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -7.900533676147461,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -6.779380798339844,
+          "top_token": "train",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "stone",
+        "train"
+      ],
+      "first": "train",
+      "rule": "return",
+      "trace": [
+        0.10137691348791122,
+        0.09045817703008652
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -10.599536895751953,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.810121536254883,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.958293914794922,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -12.054821014404297,
+          "top_token": "stone",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "stone",
+        "train"
+      ],
+      "first": "train",
+      "rule": "switch",
+      "trace": [
+        0.0958070307970047,
+        0.09437648952007294
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.451942443847656,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.839395523071289,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -10.599723815917969,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -10.736862182617188,
+          "top_token": "stone",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "train",
+        "stone"
+      ],
+      "first": "stone",
+      "rule": "return",
+      "trace": [
+        0.09701959788799286,
+        0.08784998953342438
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -2.6566600799560547,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -2.510133743286133,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -1.5497970581054688,
+          "top_token": "train",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -2.2704925537109375,
+          "top_token": "train",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "train",
+        "stone"
+      ],
+      "first": "stone",
+      "rule": "switch",
+      "trace": [
+        0.09027968347072601,
+        0.0945805087685585
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -2.4922313690185547,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -2.538461685180664,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -2.26092529296875,
+          "top_token": "train",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -1.9484310150146484,
+          "top_token": "train",
+          "correct_top1": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "train",
+        "stone"
+      ],
+      "first": "train",
+      "rule": "return",
+      "trace": [
+        0.10680809617042542,
+        0.07372915744781494
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -8.747119903564453,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -9.400781631469727,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.24782943725586,
+          "top_token": "stone",
+          "correct_top1": false
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -8.272666931152344,
+          "top_token": "stone",
+          "correct_top1": false
+        }
+      ]
+    },
+    {
+      "order": [
+        "train",
+        "stone"
+      ],
+      "first": "train",
+      "rule": "switch",
+      "trace": [
+        0.09999964386224747,
+        0.07994796335697174
+      ],
+      "samples": [
+        {
+          "mode": "baseline",
+          "gain": 0,
+          "return_margin": -9.839298248291016,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 2,
+          "return_margin": -10.342247009277344,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "local",
+          "gain": 8,
+          "return_margin": -11.723026275634766,
+          "top_token": "stone",
+          "correct_top1": true
+        },
+        {
+          "mode": "swapped",
+          "gain": 8,
+          "return_margin": -9.880000114440918,
+          "top_token": "stone",
+          "correct_top1": true
+        }
+      ]
+    }
+  ]
+}
