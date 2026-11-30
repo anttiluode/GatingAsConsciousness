@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f5ef"><title>Surface chat · Gating as consciousness</title><link rel="stylesheet" href="../surface/style.css"><link rel="stylesheet" href="chat.css"></head>
+<body><header><nav><a class="brand" href="../">Gating as consciousness</a><div><a href="../">Frozen decisions</a><a href="../live/">The Return Loop</a></div></nav></header>
+<main><section class="intro"><p class="meta">Qwen2.5–0.5B &nbsp; / &nbsp; Block 12</p><h1>Surface chat</h1><p>Talk to Qwen with fatigue inside the model. Change the gate and replay your message to hear what changes.</p></section>
+<div class="layout"><section class="card"><div class="heading"><h2>Conversation</h2><span id="turns">New chat</span></div>
+<div id="messages" aria-label="Conversation transcript"></div>
+<form id="form"><label for="message">Your message</label><textarea id="message" rows="3" required maxlength="3000" placeholder="What keeps a thought coming back?"></textarea>
+<div class="actions"><button id="send">Send</button><button type="button" class="secondary" id="stop" hidden>Stop reply</button></div></form>
+<p id="status" role="status">The first message loads Qwen locally (786 MB). Your messages stay in this tab.</p></section>
+<aside class="card"><h2>Fatigue gate</h2><label for="mode">Unit history</label><select id="mode"><option value="history">Own history</option><option value="shuffled">Shuffled history</option><option value="plain">Plain Qwen</option></select>
+<label for="gain">Fatigue gain <output id="amount">1</output></label><input type="range" id="gain" min="0" max="3" step=".25" value="1">
+<div class="sub"><div class="heading"><h2>During the reply</h2><span id="count">0 tokens</span></div>
+<svg viewBox="0 0 300 90" role="img" aria-label="Mean remaining unit gain for each emitted token"><path d="M12 10H292 M12 45H292 M12 80H292" fill="none" stroke="#c8d4cb"/><polyline id="trace" fill="none" stroke="#19697a" stroke-width="2.4"/><circle id="point" r="3" fill="#19697a" visibility="hidden"/></svg>
+<p class="caption" id="mean">Mean unit gain by token, from 0 (silent) to 1 (fully open).</p></div>
+<button class="secondary" id="replay" disabled>Replay last message</button><p class="caption">Replay uses the same conversation prefix. Both versions stay visible. The newest completed reply continues the chat.</p>
+<button class="secondary" id="reset" disabled>New conversation</button></aside></div>
+<details class="method"><summary>What the gate does while chatting</summary><p>At each turn Qwen rereads the conversation with the gate open. From the first reply decision onward, the gate scales each unit’s contribution using recent activity. The trace then updates from the contribution that actually passed. Shuffled history assigns each unit another trace within its prompt-activity group. Plain Qwen keeps the gate fully open.</p><p>Replies use greedy decoding and stop at an end token or after 96 generated tokens. Each prompt fits the latest complete turns into 768 tokens. Reloading clears this conversation.</p></details>
+</main><script type="module" src="app.mjs"></script></body></html>

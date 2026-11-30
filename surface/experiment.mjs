@@ -18,17 +18,23 @@ export function traces(activation, seed = 2147) {
   // One scale per trial preserves the exact multiset in the shuffled twin.
   const scale = recent.reduce((a,b) => a+b, 0) / WIDTH || 1;
   const history = Float32Array.from(recent, x => x / scale);
-  const shuffled = history.slice();
+  const map = shuffleMap(mean, seed);
+  return {history, shuffled: Float32Array.from(map, i => history[i])};
+}
+
+// Assign donor units once using activity measured during the neutral prefix.
+export function shuffleMap(mean, seed = 2147) {
+  const map = Uint32Array.from(mean.keys());
   const order = Array.from(mean.keys()).sort((a,b) => mean[a]-mean[b]);
   for (let bin = 0; bin < WIDTH; bin += 64) {
     for (let i = Math.min(bin+64, WIDTH)-1; i > bin; i--) {
       seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
       const k = bin + Math.floor((seed / 4294967296) * (i-bin+1));
       const a = order[i], b = order[k];
-      [shuffled[a], shuffled[b]] = [shuffled[b], shuffled[a]];
+      [map[a], map[b]] = [map[b], map[a]];
     }
   }
-  return {history, shuffled};
+  return map;
 }
 
 export function summarize(logits, trial) {
@@ -55,8 +61,8 @@ export function patchModel(blob, patch) {
   return new Blob(pieces);
 }
 
-const tensorNames = Array.from({length:24}, (_,i) => ['key','value'].map(part => i+'.'+part)).flat();
-function feeds(ort, ids, pastLength, cache, gate) {
+export const tensorNames = Array.from({length:24}, (_,i) => ['key','value'].map(part => i+'.'+part)).flat();
+export function feeds(ort, ids, pastLength, cache, gate) {
   const n = ids.length;
   const ints = values => new ort.Tensor('int64', BigInt64Array.from(values, BigInt), [1, values.length]);
   const data = {input_ids:ints(ids), attention_mask:ints(Array(n+pastLength).fill(1)),
