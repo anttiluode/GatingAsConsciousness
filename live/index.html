@@ -5,4 +5,10 @@
 <div class="title sub"><h2>Decision log</h2><span>Latest first</span></div><div id="events" role="list"></div></section>
 <section class="panel"><div class="title"><h2>Learned preferences</h2><button id="neutral" class="small">Compare neutral</button></div><p class="hint">Feedback adjusts which approach the loop tries. Topic fatigue fades between visits.</p><div id="prefs"></div><p id="comparison" hidden></p></section></div>
 <section class="panel talk"><div class="title"><h2>Conversation</h2><span id="engine">Trace reader</span></div><div class="model"><button id="load">Enable Qwen chat</button><small id="modelInfo">Optional model download · runs in your browser</small></div><div id="messages" aria-live="polite"></div><form id="form"><label for="message">Message the loop</label><textarea id="message" rows="2" maxlength="700" placeholder="What makes an idea worth revisiting?" required></textarea><div class="compose"><small id="save">Memory stays in this browser.</small><button class="primary" type="submit">Send</button></div></form></section></div>
+<details class="panel first-run" id="first-run"><summary>First conversation · November 30, 2026</summary>
+<p>Antti opened with a greeting. Qwen repeated its name until the reply cut off. On the very next turn it answered in an ordinary sentence.</p>
+<dl><dt>Antti</dt><dd>hi there qwen</dd><dt>Qwen <small>(excerpt)</small></dt><dd>Hi Qwen Qwen Qwen Qwen Qwen Qwen…</dd>
+<dt>Antti</dt><dd>yay! qwen!</dd><dt>Qwen</dt><dd>That's great to hear! How can I assist you today?</dd>
+<dt>Antti</dt><dd>hey you are working, yaya!</dd><dt>Qwen</dt><dd>I'm here! What can I do for you?</dd></dl>
+<p>Later, Qwen treated “drring” as the name of a game and invented details about it. The repetition stopped before the factual errors did. This session records the change in output; it leaves the cause open.</p></details>
 <footer><span>Gating as Consciousness</span><button id="reset" class="small">Reset session</button></footer></main><script type="module" src="app.mjs"></script></body></html>
