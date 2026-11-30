@@ -1,6 +1,7 @@
 # Gating as consciousness?
 
 [Open the fatigue surface](https://anttiluode.github.io/GatingAsConsciousness/) to compare internal unit fatigue in three frozen Qwen decisions. [Experiment and results](surface/README.md)
+[Chat with the fatigue gate](https://anttiluode.github.io/GatingAsConsciousness/chat/) to try open-ended replies and replay the same prompt with another setting.
 
 [Open The Return Loop](https://anttiluode.github.io/GatingAsConsciousness/live/) to talk to the experiment, watch its decisions and compare its learned preferences with a neutral next-step policy. [How the live loop works](live/README.md)
 

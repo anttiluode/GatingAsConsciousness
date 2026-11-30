@@ -26,3 +26,7 @@ node reference.mjs /path/to/model_q4.onnx
 ```
 
 The script verifies the model SHA-256 before it applies the patch. To rebuild the patch manifest, run `python build_patch.py /path/to/model_q4.onnx` with the onnx package installed. To rebuild the fixed token IDs, run `python build_cases.py /path/to/tokenizer.json` with the tokenizers package and the tokenizer from the same model revision. The builder verifies both candidate completions are single tokens at each boundary. Serve the repository root over localhost or HTTPS to use the page.
+
+## Open-ended surface chat
+
+[Surface chat](https://anttiluode.github.io/GatingAsConsciousness/chat/) reuses the instrumented model for multi-turn, greedy generation. Each turn prefills the visible conversation neutrally. The final prompt token and every subsequent answer decision receive the selected gate. Fatigue updates from absolute post-gate contributions. For the shuffled condition the donor permutation is fixed from the neutral prefix for that reply. Replaying the last message holds the prompt fixed while allowing a different setting. Later generated tokens condition on each reply’s own continuation. The mean-gain plot summarizes the applied channel multipliers per emitted token.
