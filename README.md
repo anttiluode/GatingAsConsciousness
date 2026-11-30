@@ -1,5 +1,7 @@
 # Gating as consciousness?
 
+[Open The Return Loop](https://antti-return-loop.anttiluode.chatgpt.site) to talk to the experiment, watch its decisions and compare its learned preferences with a neutral next-step policy. [How the live loop works](live/README.md)
+
 A thought experiment about choosing what to let through. Suppose several possible thoughts are already active. An intention held a moment ago might change which one gets to shape the next moment. How could we tell whether that happened?
 
 Two questions follow. One is about access. Which signals can affect later memory, reasoning or action? The other is about experience. Why does any of that activity feel like something? The experiment here measures access. The larger conjecture is that access becomes especially interesting when the admitted content can change how the *next* gate is set.
