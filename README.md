@@ -6,6 +6,8 @@ Two questions follow. One is about access. Which signals can affect later memory
 
 The [layer 1 circuit guide and second experiment](LAYER1.md) follow the Martinotti connection to neighboring interneurons, incoming axons and individual tuft branches. Run `python3 layer1.py` to test when a brief inhibitory pulse can make an identical later input count for more.
 
+The [traveling-wave experiment](WAVE.md) gives adaptation a location. Reflecting only the hidden history reverses a moving patch while preserving its visible state at the moment of the intervention.
+
 ## Experiment 1 · What survives one bit of memory?
 
 Three independent fair bits stand for three candidate signals. A cue singles out one channel. Later, a question asks for the original bit on one channel. It asks about the cued channel with probability *p*, otherwise choosing equally between the other two. Cue identity is uniform and independent of the inputs. Only one bit of input-dependent state can survive until the question. All three inputs are available together at encoding. This is a small instance of a [biased random access code](https://arxiv.org/abs/2302.08494).
